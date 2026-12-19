@@ -11,17 +11,6 @@
 - **Bot Development:** Built an interactive **Gradio** `ChatInterface` (`share=True`) capable of answering domain-specific technical queries in real time.
 - **Demonstration:** Recorded an explanatory walkthrough showcasing the bot handling industrial troubleshooting prompts alongside the base vs. fine-tuned comparison.
 
----
-
-## Demo Video
-> **[Watch the IndustryGPT Walkthrough Video](YOUR_VIDEO_LINK_HERE)** *(Replace with your YouTube / Google Drive / Loom link after recording)*
-
-Suggested demo highlights:
-1. Quick overview of the dataset and QLoRA setup.
-2. Loss curve convergence (Step 60 → Step 120).
-3. Live Gradio Q&A showing the **before vs. after** improvement on a held-out sensor troubleshooting question.
-
----
 
 ## Key Features
 - **Parameter-Efficient Fine-Tuning:** 4-bit NormalFloat (NF4) quantization with QLoRA adapters across attention and MLP projections (`q_proj`, `k_proj`, `v_proj`, `o_proj`, `gate_proj`, `up_proj`, `down_proj`).
